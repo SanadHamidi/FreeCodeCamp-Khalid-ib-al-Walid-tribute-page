@@ -1,0 +1,85 @@
+html {
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #004526;
+  color: white;
+  font-family: "Arial", sans-serif;
+}
+    
+main {
+  background-color: green;
+  margin: 0;
+  padding: 20px;
+}
+
+#title,
+#descrepion {
+  text-align: center;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+}
+
+#image,
+#img-caption {
+  margin: 10px auto;
+  text-align: center;
+}
+
+
+
+#tribute-info {
+  width: 80%;
+  max-width: 800px;
+  margin: 100px auto;
+  padding: 16px;
+  background-color: white;
+  color: green;
+  border: 3px solid #00FA9A;
+  border-radius: 10px;
+}
+
+#tribute-info p{
+  font-size: 1.2rem;
+}
+
+#tribute-info a {
+  color: green;
+}
+
+#tribute-info a:hover {
+  color: white;
+  background-color: green;
+}
+
+#quote{
+  margin: 100px auto 0 auto;
+  text-align: center;
+}
+
+footer {
+  background-color: #004526;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+footer a{
+  color: white;
+}
+
+footer a:hover{
+  color: #004526;
+  background-color: white;
+}
+
